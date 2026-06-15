@@ -1,0 +1,20 @@
+# Virtual environment
+markitdown-env/
+
+# User files — not tracked (add your own files to input\ locally)
+input/*
+output/*
+
+# Keep folder structure
+!input/.gitkeep
+!output/.gitkeep
+
+# Claude Code local settings
+.claude/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.bak
+*.tmp
